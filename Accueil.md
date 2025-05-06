@@ -11,4 +11,15 @@ Learn@Home est une association qui met en relation des enfants en difficulté sc
 * Les user stories
 * Un diagramme de cas d'usages
 
-## Vue d'ensemble
+## Les pages de l'application
+
+* Se connecter
+* Créer un compte
+* Mot de passe publié
+* Réinitialiser son mot de passe
+* Tableau de board
+* Messageries
+* Gestion des tâches
+* Calendrier
+* Mon profil
+
