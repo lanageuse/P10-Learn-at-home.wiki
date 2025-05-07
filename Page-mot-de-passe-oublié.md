@@ -7,6 +7,13 @@ Permettre aux utilisateurs qui ont oublié leur mot de passe de déclencher une 
 # Questions à préciser avec le client
 
 # Fonctionnalités essentiels
+* Formulaire de saisie de l’email pour demander la réinitialisation du mot de passe.
+* Validation du champ email (format correct et non vide).
+* Affichage d’erreurs si l’email est invalide ou inconnu.
+* Envoi d’un email avec un lien sécurisé de réinitialisation.
+* Affichage d’un message de confirmation après envoi du mail.
+* Gestion de la sécurité du lien (expiration, usage unique).
+* Page dédiée pour saisir et confirmer le nouveau mot de passe.
 
 # User stories
 * [En tant qu’utilisateur ayant oublié mon mot de passe, je veux recevoir un email contenant un lien de réinitialisation, afin de pouvoir créer un nouveau mot de passe.](https://github.com/lanageuse/P10-Learn-at-home/issues/8)
