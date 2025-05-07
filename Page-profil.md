@@ -18,6 +18,12 @@ L’objectif est de permettre à l’utilisateur de vérifier les données enreg
 
 
 # Fonctionnalités essentiels
+* Affichage des informations personnelles de base (nom, prénom, email, rôle, photo).
+* Affichage des informations spécifiques selon le rôle (groupe, niveau, liste d’élèves, etc.).
+* Affichage des indicateurs de statut (compte actif, email validé, dernière connexion).
+* Modification des informations personnelles.
+* Changement du mot de passe.
+* Changement de la photo de profil.
 
 # User stories
 
