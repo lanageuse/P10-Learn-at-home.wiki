@@ -1,5 +1,5 @@
 # Maquette
-![image](https://github.com/user-attachments/assets/a2f034bb-f2a2-4f6c-b381-d57ae210cc5a)
+![image](https://github.com/user-attachments/assets/26c085d1-f01a-4bab-bf32-8b9991ea6984)
 # Diagramme de cas d'usages
 ![image](https://github.com/user-attachments/assets/856936c7-3908-44f1-8e27-752c70868f05)
 # Objectif de la page
