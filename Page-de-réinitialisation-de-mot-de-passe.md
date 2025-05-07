@@ -16,5 +16,6 @@ Permettre à l’utilisateur, après avoir cliqué sur le lien reçu par email, 
 * Page dédiée pour saisir et confirmer le nouveau mot de passe.
 
 # User stories
-* [En tant qu’utilisateur ayant oublié mon mot de passe, je veux recevoir un email contenant un lien de réinitialisation, afin de pouvoir créer un nouveau mot de passe.](https://github.com/lanageuse/P10-Learn-at-home/issues/8)
-* [En tant qu’utilisateur, je veux être alerté si un champ est vide ou invalide avant l’envoi du formulaire, afin de corriger mes erreurs](https://github.com/lanageuse/P10-Learn-at-home/issues/9)
+* [En tant qu’utilisateur ayant reçu un lien de réinitialisation, je veux pouvoir définir un nouveau mot de passe, afin de me reconnecter à mon compte.](https://github.com/lanageuse/P10-Learn-at-home/issues/11)
+* [En tant qu’utilisateur sur le formulaire de réinitialisation, je veux être informé si un champ est vide ou si le mot de passe ne respecte pas les règles, afin de corriger ma saisie.](https://github.com/lanageuse/P10-Learn-at-home/issues/12)
+* [En tant qu’utilisateur, je veux être alerté si le mot de passe et sa confirmation ne correspondent pas, afin de les corriger avant validation.](https://github.com/lanageuse/P10-Learn-at-home/issues/13)
