@@ -18,9 +18,6 @@ Cette page est la base pour permettre à l’utilisateur de visualiser ses engag
 # Questions à préciser avec le client
 
 # Fonctionnalités essentiels
-
-Voici les **fonctionnalités essentielles** en Markdown à puce, version concise :
-
 * Affichage de tous les événements liés au compte utilisateur.
 * Affichage des informations principales pour chaque événement.
 * Changement de vue du calendrier (jour, semaine, mois).
