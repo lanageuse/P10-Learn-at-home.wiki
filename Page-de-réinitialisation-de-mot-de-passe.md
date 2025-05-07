@@ -7,13 +7,14 @@ Permettre à l’utilisateur, après avoir cliqué sur le lien reçu par email, 
 # Questions à préciser avec le client
 
 # Fonctionnalités essentiels
-* Formulaire de saisie de l’email pour demander la réinitialisation du mot de passe.
-* Validation du champ email (format correct et non vide).
-* Affichage d’erreurs si l’email est invalide ou inconnu.
-* Envoi d’un email avec un lien sécurisé de réinitialisation.
-* Affichage d’un message de confirmation après envoi du mail.
-* Gestion de la sécurité du lien (expiration, usage unique).
-* Page dédiée pour saisir et confirmer le nouveau mot de passe.
+* Affichage d’un formulaire sécurisé pour saisir et confirmer le nouveau mot de passe.
+* Vérification que les champs ne sont pas vides.
+* Validation de la robustesse du nouveau mot de passe.
+* Vérification que le mot de passe et la confirmation correspondent.
+* Affichage des erreurs ou messages d’aide en cas de problème.
+* Enregistrement sécurisé du nouveau mot de passe en base.
+* Redirection vers la page de connexion après succès.
+
 
 # User stories
 * [En tant qu’utilisateur ayant reçu un lien de réinitialisation, je veux pouvoir définir un nouveau mot de passe, afin de me reconnecter à mon compte.](https://github.com/lanageuse/P10-Learn-at-home/issues/11)
