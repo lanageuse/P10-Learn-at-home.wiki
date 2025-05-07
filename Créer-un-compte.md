@@ -10,7 +10,7 @@ Permettre à tout nouvel utilisateur de créer un compte personnel en renseignan
 * Actuellement les inscriptions se font via un seul formulaire, faut-il séparer en deux formulaires (1 étudiant, 1 tuteur) ?
 * Quelles sont les champs obligatoires ?
 # Fonctionnalités essentiels
-* Formulaire d’inscription avec identifiant/email, mot de passe et type de compte.
+* Formulaire d’inscription avec email, mot de passe et type de compte.
 * Validation des champs et gestion des erreurs utilisateur.
 * Vérification de la robustesse et sécurité du mot de passe.
 * Envoi d’un email de confirmation après inscription.
