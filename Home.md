@@ -7,7 +7,7 @@ Learn@Home est une association qui met en relation des enfants en difficulté sc
 
 * L'objectif de la page
 * Les questions que je dois préciser avec le client si besoin
-* Les fonctionnalités essentiels pour cette page
+* Les fonctionnalités essentiels à développer pour cette page
 * Les user stories
 * Un diagramme de cas d'usages
 
