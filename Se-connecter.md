@@ -6,6 +6,6 @@
 Permettre aux utilisateurs (étudiants, tuteurs) d’accéder à leur espace personnel en saisissant leurs identifiants (email/identifiant + mot de passe), avec possibilité de rester connecté et de récupérer leur mot de passe en cas d’oubli.
 # user stories
 * [En tant qu’élève ou bénévole, je veux me connecter afin d’accéder aux fonctionnalités du site](https://github.com/lanageuse/P10-Learn-at-home/issues/1)
-* [En tant qu’utilisateur non connecté, je veux accéder via un lien à la page de Mot de passe oublié afin de pouvoir modifier mon mot de passe](https://github.com/lanageuse/P10-Learn-at-home/issues/2)(https://github.com/lanageuse/P10-Learn-at-home/issues/10)
+* [En tant qu’utilisateur non connecté, je veux accéder via un lien à la page de Mot de passe oublié afin de pouvoir modifier mon mot de passe](https://github.com/lanageuse/P10-Learn-at-home/issues/2)
 * [En tant qu’utilisateur non connecté, je veux accéder via un lien à la page de création de compte afin de compléter mon inscription](https://github.com/lanageuse/P10-Learn-at-home/issues/3)
 * [En tant qu’utilisateur, je veux être alerté si un champ est vide ou invalide avant l’envoi du formulaire de connexion, afin de corriger mes erreurs.](https://github.com/lanageuse/P10-Learn-at-home/issues/10)
