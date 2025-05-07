@@ -5,7 +5,15 @@
 ![image](https://github.com/user-attachments/assets/56969aca-71b0-435b-ae43-05718b3c7fdd)
 
 # Objectif de la page
+L’objectif est de créer une page dédiée où l’utilisateur connecté (élève, tuteur, admin) peut visualiser ses informations personnelles et les consulter facilement.
 
+Elle doit afficher :
+
+* les informations de base (nom, prénom, email, rôle, photo de profil),
+* les informations spécifiques selon le rôle (par exemple : groupe, niveau pour les élèves ; liste d’élèves suivis pour les tuteurs),
+* éventuellement des indicateurs de statut (par ex. compte actif, email validé, dernière connexion).
+
+L’objectif est de permettre à l’utilisateur de vérifier les données enregistrées à son sujet et de savoir si tout est à jour.
 # Questions à préciser avec le client
 
 
