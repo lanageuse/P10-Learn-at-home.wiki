@@ -7,7 +7,13 @@
 # Questions à préciser avec le client
 Cette page doit permettre à l’utilisateur connecté (étudiant, tuteur) d’accéder rapidement à ses échanges passés et présents, d’identifier les nouveaux messages, et d’interagir facilement en temps réel avec ses contacts.
 # Fonctionnalités essentiels
-
+* Affichage de la liste des contacts et des discussions récentes.
+* Visualisation de l’historique des messages pour chaque contact.
+* Affichage de notifications ou badges pour les nouveaux messages.
+* Envoi et réception de messages en temps réel.
+* Ajout, modification et suppression de contacts.
+* Suppression de conversations de la liste.
+* Modification et suppression de ses propres messages.
 
 
 # User stories
