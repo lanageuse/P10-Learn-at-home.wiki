@@ -4,6 +4,8 @@
 ![image](https://github.com/user-attachments/assets/fba94a54-5d3c-4f75-89ca-8dd0ac4964e2)
 # Objectif
 Permettre aux utilisateurs (étudiants, tuteurs) d’accéder à leur espace personnel en saisissant leurs identifiants (email/identifiant + mot de passe), avec possibilité de rester connecté et de récupérer leur mot de passe en cas d’oubli.
+# Questions à poser au client
+* Est ce que la fonctionnalité rester connecté vous pertinent ? 
 # user stories
 * [En tant qu’élève ou bénévole, je veux me connecter afin d’accéder aux fonctionnalités du site](https://github.com/lanageuse/P10-Learn-at-home/issues/1)
 * [En tant qu’utilisateur non connecté, je veux accéder via un lien à la page de Mot de passe oublié afin de pouvoir modifier mon mot de passe](https://github.com/lanageuse/P10-Learn-at-home/issues/2)
