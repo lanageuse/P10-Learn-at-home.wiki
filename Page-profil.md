@@ -12,3 +12,8 @@
 # Fonctionnalités essentiels
 
 # User stories
+
+* [En tant qu’utilisateur, je veux voir ma page profil, afin de consulter mes informations personnelles.](https://github.com/lanageuse/P10-Learn-at-home/issues/47)
+* [En tant qu’utilisateur, je veux pouvoir modifier les informations de mon profil, afin de les maintenir à jour.](https://github.com/lanageuse/P10-Learn-at-home/issues/48)
+* [En tant qu’utilisateur, je veux pouvoir changer mon mot de passe, afin de sécuriser mon compte.](https://github.com/lanageuse/P10-Learn-at-home/issues/49)
+* [En tant qu’utilisateur, je veux pouvoir changer mon image de profil, afin de personnaliser mon compte.](https://github.com/lanageuse/P10-Learn-at-home/issues/50)
