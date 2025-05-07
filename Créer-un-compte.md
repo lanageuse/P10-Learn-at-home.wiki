@@ -6,7 +6,7 @@
 Permettre à tout nouvel utilisateur de créer un compte personnel en renseignant ses informations nécessaires (identifiant/email, mot de passe), afin d’accéder ensuite à son espace personnel et utiliser les fonctionnalités de la plateforme.
 # Questions à préciser avec le client
 * Est ce que n'importe qui peut s'inscrire ?
-# Est ce que lors d'une inscription en tant que tuteur, celle-ci doit être vérifié que la personne est bien en mesure d'accompagner des élèves ? 
+* Est ce que lors d'une inscription en tant que tuteur, celle-ci doit être vérifié que la personne est bien en mesure d'accompagner des élèves ? 
 * Actuellement les inscriptions se font via un seul formulaire, faut-il séparer en deux formulaires (1 étudiant, 1 tuteur) ?
 * Quelles sont les champs obligatoires ?
 # Fonctionnalités essentiels
