@@ -3,7 +3,7 @@
 # Diagramme de cas d'usages
 ![image](https://github.com/user-attachments/assets/abd09a30-9594-4d7d-a725-b8aeee20b411)
 # Objectif de la page
-Permettre aux utilisateurs qui ont oublié leur mot de passe de déclencher une procédure sécurisée pour réinitialiser leur accès, en saisissant leur adresse email, afin de recevoir un lien sécurisé pour en définir un nouveau.
+Permettre à l’utilisateur, après avoir cliqué sur le lien reçu par email, d’accéder à une page sécurisée où il peut saisir un nouveau mot de passe, le confirmer et valider la réinitialisation, afin de pouvoir se reconnecter.
 # Questions à préciser avec le client
 
 # Fonctionnalités essentiels
