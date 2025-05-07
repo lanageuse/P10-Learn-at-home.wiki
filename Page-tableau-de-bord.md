@@ -17,6 +17,13 @@ Cette page doit présenter de manière synthétique et visuelle :
 
 
 # Fonctionnalités essentiels
+* Affichage personnalisé selon le rôle (élève, tuteur, admin).
+* Résumé des informations clés du compte (profil, notifications, messages).
+* Aperçu des tâches en cours et à venir.
+* Aperçu des événements ou rendez-vous à venir.
+* Indication du nombre de messages non lus.
+* Raccourcis vers les principales fonctionnalités (calendrier, tâches, messagerie, documents).
+* Affichage d’alertes et de rappels importants.
 
 # User stories
 * [En tant qu’élève ou tuteur, Je veux voir un tableau de bord personnalisé, Afin de visualiser rapidement les informations clés de mon compte.](https://github.com/lanageuse/P10-Learn-at-home/issues/43)
